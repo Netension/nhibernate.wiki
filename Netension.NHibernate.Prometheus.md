@@ -10,6 +10,6 @@ Provide [Prmetheus](https://prometheus.io/) metrics for [NHibernate](https://nhi
 # Provided metrics
 ## SQL statements duration
 ## Total transaction count
-## Record count
+## Records count
 
-# Usaga
+# Usage
